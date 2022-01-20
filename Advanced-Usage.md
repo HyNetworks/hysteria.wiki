@@ -20,7 +20,7 @@
   "up_mbps": 100, // Max upload Mbps per client
   "down_mbps": 100, // Max download Mbps per client
   "disable_udp": false, // Disable UDP support
-  "acl": "my_list.acl", // See ACL below
+  "acl": "my_list.acl", // See ACL page
   "mmdb": "GeoLite2-Country.mmdb", // MaxMind database for ACL country lookups
   "obfs": "AMOGUS", // Obfuscation password
   "auth": { // Authentication
@@ -165,7 +165,7 @@ hysteria_traffic_uplink_bytes_total{auth="aGFja2VyISE="} 37452
     "listen": "127.0.0.1:9000", // UDP TProxy listen address
     "timeout": 60 // UDP session timeout in seconds
   },
-  "acl": "my_list.acl", // See ACL below
+  "acl": "my_list.acl", // See ACL page
   "mmdb": "GeoLite2-Country.mmdb", // MaxMind database for ACL country lookups
   "obfs": "AMOGUS", // Obfuscation password
   "auth": "[BASE64]", // Authentication payload in Base64

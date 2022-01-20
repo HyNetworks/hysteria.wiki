@@ -1,4 +1,4 @@
-This is only a bare-bones example to get the server and client running. Go to [Advanced Usage](https://github.com/HyNetwork/hysteria/wiki/Advanced-Usage)
+This is only a bare-bones example to get the server and client running. Go to [Advanced Usage](Advanced-Usage.md)
 for all the available options.
 
 ### Server
@@ -38,7 +38,7 @@ clients need additional configuration. To use your own existing TLS certificate,
 The (optional) `obfs` option obfuscates the protocol using the provided password, so that it is not apparent that this
 is Hysteria/QUIC, which could be useful for bypassing DPI blocking or QoS. If the passwords of the server and client do
 not match, no connection can be established. Therefore, this can also serve as a simple password authentication. For
-more advanced authentication schemes, see `auth` below.
+more advanced authentication schemes, see `auth` in [Advanced Usage](Advanced-Usage.md).
 
 `up_mbps` and `down_mbps` limit the maximum upload and download speed of the server for each client. Feel free to remove
 them if you don't need.
@@ -75,7 +75,7 @@ Same as the server side, create a `config.json` under the root directory of the 
 ```
 
 This config enables a SOCKS5 proxy (with both TCP & UDP support), and an HTTP proxy at the same time. There are many
-other modes in Hysteria, be sure to check them out in [Advanced Usage](https://github.com/HyNetwork/hysteria/wiki/Advanced-Usage)! To enable or disable a mode,
+other modes in Hysteria, be sure to check them out in [Advanced Usage](Advanced-Usage.md)! To enable or disable a mode,
 simply add or remove its entry in the config file.
 
 If your server certificate is not issued by a trusted CA, you need to specify the CA used
