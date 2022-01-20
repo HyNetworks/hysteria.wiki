@@ -1,4 +1,4 @@
-This is only a bare-bones example to get the server and client running. Go to [Advanced usage](#advanced-usage)
+This is only a bare-bones example to get the server and client running. Go to [Advanced Usage](https://github.com/HyNetwork/hysteria/wiki/Advanced-Usage)
 for all the available options.
 
 ### Server
@@ -75,7 +75,7 @@ Same as the server side, create a `config.json` under the root directory of the 
 ```
 
 This config enables a SOCKS5 proxy (with both TCP & UDP support), and an HTTP proxy at the same time. There are many
-other modes in Hysteria, be sure to check them out in [Advanced usage](#advanced-usage)! To enable or disable a mode,
+other modes in Hysteria, be sure to check them out in [Advanced Usage](https://github.com/HyNetwork/hysteria/wiki/Advanced-Usage)! To enable or disable a mode,
 simply add or remove its entry in the config file.
 
 If your server certificate is not issued by a trusted CA, you need to specify the CA used
