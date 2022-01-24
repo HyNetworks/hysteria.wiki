@@ -1,4 +1,8 @@
-ACL allows you to define how incoming connections are handled. It's available on both server (ALL) & client (HTTP/SOCKS5), using the following syntax:
+ACL allows you to define how incoming connections are handled. It's available for both servers and clients.
+
+For clients, ACL only works in HTTP and SOCKS5 modes. For other modes, all connections will go through the proxy regardless of the rules.
+
+Syntax:
 
 ```
 action condition_type condition argument
@@ -18,8 +22,8 @@ hijack cidr 192.168.1.1/24 127.0.0.1
 direct all
 ```
 
-Hysteria acts according to the first matching rule in the file for each request. When there is no match, the default
-behavior is to proxy all connections. You can override this by adding a rule at the end of the file with the condition
+Hysteria always handles a connection according to the first matching rule. When there is no match, the default
+behavior is to proxy it. You can override this by adding a rule at the end of the file with the condition
 `all`.
 
 4 actions:
