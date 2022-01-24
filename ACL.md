@@ -1,9 +1,10 @@
-ACL files describe how to process incoming requests. Both the server and the client support ACL and follow the identical
-syntax.
+ACL allows you to define how incoming connections are handled. It's available on both server (ALL) & client (HTTP/SOCKS5), using the following syntax:
 
 ```
 action condition_type condition argument
 ```
+
+`argument` is only needed for certain actions. Currently, only `hijack` needs an argument (for the target address).
 
 Example:
 
