@@ -19,4 +19,5 @@
 
 ### iOS
 
+- [Stash](https://apps.apple.com/app/stash/id1596063349)
 - [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)
