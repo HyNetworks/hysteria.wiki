@@ -24,10 +24,8 @@
   "mmdb": "GeoLite2-Country.mmdb", // MaxMind database for ACL country lookups
   "obfs": "AMOGUS", // Obfuscation password
   "auth": { // Authentication
-    "mode": "password", // Mode, supports "password" "none" and "external" for now
-    "config": {
-      "password": "yubiyubi"
-    }
+    "mode": "passwords", // Mode, supports "none" "passwords" and "external". See external authentication page for details
+    "config": ["yubiyubi", "random_password2", "Мать-Россия"]
   },
   "alpn": "ayaya", // QUIC TLS ALPN
   "prometheus_listen": ":8080", // Prometheus HTTP metrics server listen address (at /metrics)
