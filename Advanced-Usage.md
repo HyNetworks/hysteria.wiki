@@ -43,44 +43,6 @@
 Only HTTP and TLS-ALPN challenges are currently supported (no DNS challenges). Make sure your TCP ports 80/443 are
 accessible respectively.
 
-#### External authentication integration
-
-If you are a commercial proxy provider, you may want to connect Hysteria to your own authentication backend.
-
-```json5
-{
-  // ...
-  "auth": {
-    "mode": "external",
-    "config": {
-      "http": "https://api.example.com/auth" // Both HTTP and HTTPS are supported
-    }
-  }
-}
-```
-
-For the above config, Hysteria sends a POST request to `https://api.example.com/auth` upon each client's connection:
-
-```json5
-{
-  "addr": "111.222.111.222:52731",
-  "payload": "[BASE64]", // auth or auth_str of the client
-  "send": 12500000, // Negotiated server send speed for this client (Bps)
-  "recv": 12500000 // Negotiated server recv speed for this client (Bps)
-}
-```
-
-The endpoint must return results with HTTP status code 200 (even if the authentication failed):
-
-```json5
-{
-  "ok": false,
-  "msg": "No idea who you are"
-}
-```
-
-`ok` indicates whether the authentication passed. `msg` is a success/failure message.
-
 #### Prometheus Metrics
 
 You can make Hysteria expose a Prometheus HTTP client endpoint for monitoring traffic usage with `prometheus_listen`.
