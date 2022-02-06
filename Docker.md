@@ -28,7 +28,7 @@ the hysteria UDP port is correctly mapped (`-p 1234:1234/udp`)**
 # Please replace `/root/hysteria.json` with the actual configuration file location
 docker run -dt --network=host --name hysteria \
     -v /root/hysteria.json:/etc/hysteria.json \
-    tobyxdd/hysteria -config /etc/hysteria.json server
+    tobyxdd/hysteria server --config /etc/hysteria.json
 ```
 
 ### For docker-compose users
