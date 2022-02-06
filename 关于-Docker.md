@@ -25,7 +25,7 @@ hysteria 二进制可执行文件默认被安装到 `/usr/local/bin/hysteria`，
 # Please replace `/root/hysteria.json` with the actual configuration file location
 docker run -dt --network=host --name hysteria \
     -v /root/hysteria.json:/etc/hysteria.json \
-    tobyxdd/hysteria server --config /etc/hysteria.json
+    tobyxdd/hysteria -config /etc/hysteria.json server
 ```
 
 ### Docker Compose 用户 
