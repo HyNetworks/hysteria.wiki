@@ -7,6 +7,7 @@
   - Other platforms do not have glibc compatibility issues. The builds are all with tun support.
 - Use Docker or Docker Compose: [Docker](Docker)
 - Use our Arch Linux AUR: https://aur.archlinux.org/packages/hysteria/
+- Use the server installation script: https://raw.githubusercontent.com/HyNetwork/hysteria/master/install_server.sh
 - Build from source with `go build ./cmd`
 
 ### OpenWrt LuCI app
