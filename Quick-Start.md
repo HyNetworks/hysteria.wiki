@@ -49,10 +49,10 @@ To launch the server, simply run
 ./hysteria-linux-amd64 server
 ```
 
-If your config file is not named `config.json` or is in a different path, specify it with `-config`:
+If your config file is not named `config.json` or is in a different path, specify it with `-c`:
 
 ```
-./hysteria-linux-amd64 -config blah.json server
+./hysteria-linux-amd64 -c blah.json server
 ```
 
 ### Client
