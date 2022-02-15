@@ -1,12 +1,6 @@
+假设服务器地址是 `123.123.123.123`, 端口 `5678` UDP 未被防火墙拦截，已经安装了 openssl，并且 hysteria 在 `/root/hysteria/` 目录下。
 
-  1. 假设服务器地址是 `123.123.123.123`, 端口`5678`UDP/TCP协议未被防火墙拦截
-  2. 已经安装了 openssl
-  3. hysteria 已经安装在 `/root/hysteria/`目录下
-<details>
-  <summary>4. 生成自定义CA证书</summary>
-
-- 在 `/root/hysteria/` 目录下，将以下shell命令保存为 `generate.sh` , 并赋予执行权限: `chmod +x ./generate.sh` 后，运行 `./generate.sh` 命令生成自定义CA证书
-- 或者在`/root/hysteria/` 目录下，直接执行以下shell命令生成自定义CA证书
+在 `/root/hysteria/` 目录下，将以下脚本保存为 `generate.sh` 赋予执行权限: `chmod +x ./generate.sh` 后，运行 `./generate.sh` 命令生成自定义 CA 证书
 
 ``` shell
 #!/usr/bin/env bash
@@ -62,10 +56,10 @@ EOF
 ```
 </details>
 
-5. 服务端：复制 `server.json`、 `hysteria.server.crt`、 `hysteria.server.key` 到 `/root/hysteria/` 目录下，运行 `/root/hysteria/hysteria -c /root/hysteria/server.json server` 命令
+服务端：复制 `server.json`、 `hysteria.server.crt`、 `hysteria.server.key` 到 `/root/hysteria/` 目录下，运行 `/root/hysteria/hysteria -c /root/hysteria/server.json server` 命令启动服务端。
 
-6. 客户端：假设客户端运行目录也为`/root/hysteria`, 复制 `client.json`、`hysteria.ca.crt` 到 `/root/hysteria/` 目录下，运行 `/root/hysteria/hysteria -c /root/hysteria/client.json` 命令
+客户端：假设客户端运行目录也为 `/root/hysteria`, 复制 `client.json`、`hysteria.ca.crt` 到 `/root/hysteria/` 目录下，运行 `/root/hysteria/hysteria -c /root/hysteria/client.json` 命令启动客户端。
 
-7. 生成CA证书之后，根据自身情况修改服务器地址、端口和证书文件路径，加上`obfs`和`alpn`是防止首次在某些环境下被墙，第一次在全参数情况下测试通过后，可以自身网络环境删除不必须要参数，比如`obfs`和`alpn`.
+生成 CA 证书后，根据自身情况修改服务器地址、端口和证书文件路径，加上 `obfs` 和 `alpn` 是防止首次在某些环境下被墙，第一次在全参数情况下测试通过后，可以自身网络环境删除不必须要参数，比如 `obfs` 和 `alpn`
 
-8. iOS 端如果使用的是小火箭 Shadowrocket，可以把文件`hysteria.ca.crt` airdrop到手机，然后在手机上安装并信任后, 就可以使用自定义CA证书了。
+iOS 端如果使用的是小火箭 Shadowrocket，可以把文件 `hysteria.ca.crt` airdrop到手机，然后在手机上安装并信任后, 就可以使用自定义 CA 证书了。

@@ -1,10 +1,6 @@
-  1. Suppose the server address is `123.123.123.123`, UDP port `5678` is not blocked by firewall
-  2. openssl is already installed
-  3. hysteria is already installed in `/root/hysteria/`
-<details>
-  <summary>4. Generate custom CA certificate</summary>
+Assuming the server address is `123.123.123.123`, UDP port `5678` is open, openssl is installed, and hysteria is in `/root/hysteria/`.
 
-- Run the script below in `/root/hysteria/`
+Run the script below under `/root/hysteria/`:
 
 ``` shell
 #!/usr/bin/env bash
@@ -60,12 +56,11 @@ EOF
 ```
 </details>
 
-5. On the server side, copy `server.json`, `hysteria.server.crt`, `hysteria.server.key` to `/root/hysteria/`,
-   run `/root/hysteria/hysteria -c /root/hysteria/server.json server`
+On the server side, copy `server.json`, `hysteria.server.crt`, `hysteria.server.key` to `/root/hysteria/`. Run `/root/hysteria/hysteria -c /root/hysteria/server.json server` to start the server.
 
-6. On the client side, assuming that the client is also in `/root/hysteria`, copy `client.json`, `hysteria.ca.crt`
-   to `/root/hysteria/`, run `/root/hysteria/hysteria -c /root/hysteria/client.json`
+On the client side, assuming that the client is also in `/root/hysteria`, copy `client.json`, `hysteria.ca.crt`
+   to `/root/hysteria/`. Run `/root/hysteria/hysteria -c /root/hysteria/client.json` to start the client.
 
-7. After getting your certificate, modify the server address, port, certificate path, etc. according to your needs
+Make sure to change the server address, port, certificate path, etc. according to your needs.
 
-8. If you are using Shadowrocket on iOS, you can airdrop the file `hysteria.ca.crt` to your device and install it
+If you are using a 3rd party client (e.g. Shadowrocket) on iOS, you can airdrop the file `hysteria.ca.crt` to your device and install it.
