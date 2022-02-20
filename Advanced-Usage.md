@@ -159,3 +159,4 @@ TPROXY modes (`tproxy_tcp` & `tproxy_udp`) are only available on Linux.
 References:
 - https://www.kernel.org/doc/Documentation/networking/tproxy.txt
 - https://powerdns.org/tproxydoc/tproxy.md.html
+- https://v2.gost.run/en/redirect/
