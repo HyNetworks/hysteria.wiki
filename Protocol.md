@@ -141,4 +141,6 @@ for i = 0 to len(payload) - 1
     obfuscated[i] = payload[i] XOR hash[i % 32]
 ```
 
+The deobfuscator MUST use the same algorithms to calculate the salted hash and deobfuscate the payload.
+
 Any invalid packets MUST be silently dropped.
