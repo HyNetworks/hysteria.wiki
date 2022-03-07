@@ -4,6 +4,7 @@
 - [Installation](Installation)
 - [Quick Start](Quick-Start)
 - [Advanced Usage](Advanced-Usage)
+- [Common Problems](Common-Problems)
 - [External Authentication](External-Authentication)
 - [Optimizations](Optimizations)
 - [ACL](ACL)
