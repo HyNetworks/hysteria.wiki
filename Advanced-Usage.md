@@ -33,7 +33,6 @@
   "recv_window_client": 67108864, // QUIC connection receive window
   "max_conn_client": 4096, // Max concurrent connections per client
   "disable_mtu_discovery": false, // Disable Path MTU Discovery (RFC 8899)
-  "ipv6_only": false, // Only resolve domains to IPv6 address. Set it to true if your server only has IPv6 addresses.
   "resolver": "1.1.1.1:53", // DNS resolver address
   "resolve_preference": "64", // DNS IPv4/IPv6 preference. Available options: "64" (IPv6 first, fallback to IPv4), "46" (IPv4 first, fallback to IPv6), "6" (IPv6 only), "4" (IPv4 only)
   "socks5_outbound": {
