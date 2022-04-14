@@ -27,7 +27,7 @@
 - [日志](日志)
 - [自定义 CA 方法](自定义-CA-方法)
 - [Docker](关于-Docker)
-- [关于 HTTP/3 与 Hysteria 的未来](关于-HTTP3)
+- [关于 HTTP/3](关于-HTTP3)
 
 ### Dev
 
