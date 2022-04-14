@@ -1,4 +1,4 @@
-## 关于 HTTP/3 与 Hysteria 的未来
+## 关于 HTTP/3
 
 随着众多网站和 CDN 的支持，基于 QUIC 的 HTTP/3 正越来越流行。长远来看 UDP 将会替代 TCP 成为承载 Web 流量的主流协议。
 
