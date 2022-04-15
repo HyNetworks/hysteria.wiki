@@ -17,7 +17,9 @@
   },
   "cert": "/home/ubuntu/my_cert.crt", // Cert file, mutually exclusive with the ACME options above
   "key": "/home/ubuntu/my_key.crt", // Key file, mutually exclusive with the ACME options above
+  "up": "100 Mbps", // Max upload speed per client, mutually exclusive with "up_mbps" below
   "up_mbps": 100, // Max upload Mbps per client
+  "down": "100 Mbps", // Max download speed per client, mutually exclusive with "down_mbps" below
   "down_mbps": 100, // Max download Mbps per client
   "disable_udp": false, // Disable UDP support
   "acl": "my_list.acl", // See ACL page
@@ -42,6 +44,22 @@
   }
 }
 ```
+
+#### Speed
+
+Format: `[Integer] [Unit]` e.g. `100 Mbps`, `640 KBps`, `2 Gbps`
+
+Supported units **(case sensitive, b = bits, B = bytes, 8b=1B)**:
+- bps (bits per second)
+- Bps (bytes per second)
+- Kbps (kilobits per second)
+- KBps (kilobytes per second)
+- Mbps (megabits per second)
+- MBps (megabytes per second)
+- Gbps (gigabits per second)
+- GBps (gigabytes per second)
+- Tbps (terabits per second)
+- TBps (terabytes per second)
 
 #### ACME
 
@@ -72,7 +90,9 @@ hysteria_traffic_uplink_bytes_total{auth="aGFja2VyISE="} 37452
 {
   "server": "example.com:36712", // Server address
   "protocol": "faketcp", // Blank, "udp", "wechat-video", "faketcp"
+  "up": "10 Mbps", // Max upload speed, mutually exclusive with "up_mbps" below
   "up_mbps": 10, // Max upload Mbps
+  "down": "50 Mbps", // Max download speed, mutually exclusive with "down_mbps" below
   "down_mbps": 50, // Max download Mbps
   "retry": 3, // Number of retries when unable to connect to the server at startup. 0 (default) = no retry. Negative value = infinite retries.
   "retry_interval": 5, // Retry interval in seconds
