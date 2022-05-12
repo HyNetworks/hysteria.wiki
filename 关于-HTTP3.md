@@ -8,7 +8,7 @@ Hysteria 目前是通过修改了拥塞控制的 QUIC 转发 TCP 流量，避免
 
 QUIC 流量对于代理这样的中间人来说，能做的只有原封不动转发这些加密的 UDP 包。
 
-### 短期解决方案
+### 目前解决方案
 
 目前所有的网站与 App 都只是把 QUIC 作为一个升级选项。如果网络环境不支持（比如 UDP 根本不通）则会回退到 TCP 的 HTTP/2 或者更低版本。**要保留 Hysteria 的加速效果，请确保你用的是 HTTP/2 或以下。**
 
@@ -18,11 +18,9 @@ QUIC 流量对于代理这样的中间人来说，能做的只有原封不动转
 
 - Chrome: 打开 `chrome://flags/` 找到 `Experimental QUIC protocol` 选项，切换到 `Disable`
 - Firefox: 打开 `about:config` 找到 `network.http.http3.enabled` 选项，切换到 `false`
-- 通过规则屏蔽 UDP 443 端口
+- 通过规则屏蔽 UDP 443 端口 (在 [ACL](关于-ACL) 中添加规则 `block all udp/443`)
 
-Hysteria 也会在接下来的版本中对 ACL 进行升级，允许匹配特定协议与端口来支持这种需求。
-
-### 长期解决方案
+### 其他解决方案
 
 目前能想到的办法只有添加 FEC (Forward Error Correction) 来降低感知的 UDP 丢包率来 "讨好" 应用层 QUIC 的拥塞控制。由于 Hysteria 目前用于转发 TCP 流量的拥塞控制已经足够好，添加 FEC 反而会因冗余数据减速，计划 FEC 将只用于 UDP 转发。
 
