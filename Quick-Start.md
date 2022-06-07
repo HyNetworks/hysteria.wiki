@@ -89,3 +89,15 @@ Some users may attempt to forward other encrypted proxy protocols such as Shadow
 works, it's not optimal from a performance standpoint - Hysteria itself uses TLS, considering that the proxy protocol
 being forwarded is also encrypted, and the fact that almost all sites are now using HTTPS, it essentially becomes triple
 encryption. If you need a proxy, just use our proxy modes.
+
+To launch the client, simply run
+
+```
+./hysteria-linux-amd64
+```
+
+If your config file is not named `config.json` or is in a different path, specify it with `-c`:
+
+```
+./hysteria-linux-amd64 -c blah.json
+```
