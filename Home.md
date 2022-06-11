@@ -5,7 +5,8 @@ Hysteria is a feature-packed proxy & relay utility optimized for lossy, unstable
 - SOCKS5 proxy (TCP & UDP)
 - HTTP/HTTPS proxy
 - TCP/UDP relay
-- TCP/UDP TPROXY (Linux only)
+- TCP/UDP TPROXY (Linux)
+- TCP REDIRECT (Linux)
 - TUN (TAP on Windows)
 - Still growing...
 

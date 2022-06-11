@@ -41,6 +41,10 @@
     "server": "55.66.77.88:1080", // SOCKS5 proxy server
     "user": "user", // SOCKS5 proxy username
     "password": "password" // SOCKS5 proxy password
+  },
+  "bind_outbound": {
+    "address": "5.6.7.8", // Bind address for outbound connections
+    "device": "eth0" // Bind device for outbound connections (usually requires root)
   }
 }
 ```
@@ -152,6 +156,10 @@ hysteria_traffic_uplink_bytes_total{auth="aGFja2VyISE="} 37452
     "listen": "127.0.0.1:9000", // UDP TProxy listen address
     "timeout": 60 // UDP session timeout in seconds
   },
+  "redirect_tcp": {
+    "listen": "127.0.0.1:9500", // TCP Redirect listen address
+    "timeout": 300 // TCP timeout in seconds
+  },
   "acl": "my_list.acl", // See ACL page
   "mmdb": "GeoLite2-Country.mmdb", // MaxMind database for ACL country lookups
   "obfs": "AMOGUS", // Obfuscation password
@@ -182,9 +190,10 @@ If your server is behind a firewall, open the corresponding TCP port instead of 
 
 #### Transparent proxy
 
-TPROXY modes (`tproxy_tcp` & `tproxy_udp`) are only available on Linux.
+TPROXY and REDIRECT modes (`tproxy_tcp`, `tproxy_udp`, `redirect_tcp`) are only available on Linux.
 
 References:
 - https://www.kernel.org/doc/Documentation/networking/tproxy.txt
 - https://powerdns.org/tproxydoc/tproxy.md.html
 - https://v2.gost.run/en/redirect/
+- https://www.linuxtopia.org/Linux_Firewall_iptables/x4508.html
