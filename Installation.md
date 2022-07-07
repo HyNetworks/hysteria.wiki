@@ -9,6 +9,7 @@
 - Use our Arch Linux AUR: https://aur.archlinux.org/packages/hysteria/
 - Use the server installation script: https://raw.githubusercontent.com/HyNetwork/hysteria/master/install_server.sh
 - Build from source with `go build ./cmd`
+- [Clash.Meta](https://github.com/MetaCubeX/Clash.Meta)
 
 ### OpenWrt LuCI app
 
@@ -17,6 +18,7 @@
 ### Android
 
 - [SagerNet](https://github.com/SagerNet/SagerNet) with [hysteria-plugin](https://github.com/SagerNet/SagerNet/releases/tag/hysteria-plugin-1.1.0)
+- [Clash Meta for Android](https://github.com/MetaCubeX/ClashMetaForAndroid)
 
 ### iOS
 
