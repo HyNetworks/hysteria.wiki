@@ -1,10 +1,6 @@
 ### Windows, Linux, macOS CLI
 
 - Download pre-built binaries from https://github.com/tobyxdd/hysteria/releases
-  - Linux builds are available as `hysteria-tun` (with tun support) and `hysteria` (without tun support). Builds 
-    without tun support are statically linked and do not depend on glibc. **If you use a Linux distribution that 
-    can't run `hysteria-tun` properly, try `hysteria` instead.**
-  - Other platforms do not have glibc compatibility issues. The builds are all with tun support.
 - Use Docker or Docker Compose: [Docker](Docker)
 - Use our Arch Linux AUR: https://aur.archlinux.org/packages/hysteria/
 - Use the server installation script: https://raw.githubusercontent.com/HyNetwork/hysteria/master/install_server.sh

@@ -35,7 +35,7 @@
   "recv_window_client": 67108864, // QUIC connection receive window
   "max_conn_client": 4096, // Max concurrent connections per client
   "disable_mtu_discovery": false, // Disable Path MTU Discovery (RFC 8899)
-  "resolver": "1.1.1.1:53", // DNS resolver address
+  "resolver": "udp://1.1.1.1:53", // DNS resolver address
   "resolve_preference": "64", // DNS IPv4/IPv6 preference. Available options: "64" (IPv6 first, fallback to IPv4), "46" (IPv4 first, fallback to IPv6), "6" (IPv6 only), "4" (IPv4 only)
   "socks5_outbound": {
     "server": "55.66.77.88:1080", // SOCKS5 proxy server
@@ -88,6 +88,17 @@ hysteria_traffic_uplink_bytes_total{auth="aGFja2VyISE="} 37452
 
 `auth` is the auth payload sent by the clients, encoded in Base64.
 
+#### DNS
+
+Hysteria supports a variety of DNS protocols.
+
+- Standard UDP/TCP: `udp://host`, `tcp://host`, `udp://host:port`, `tcp://host:port`
+- DNS over HTTPS: `https://url`
+- DNS over TLS: `tls://host`, `tls://host:port`
+- DNS over QUIC: `quic://host:port`
+
+When no scheme is provided and the address is just an IP address, it wil be assumed to be a UDP DNS server on port 53.
+
 ### Client
 
 ```json5
@@ -118,11 +129,7 @@ hysteria_traffic_uplink_bytes_total{auth="aGFja2VyISE="} 37452
   "tun": {
     "name": "tun-hy", // TUN interface name
     "timeout": 300, // Timeout in seconds
-    "address": "192.0.2.2", // TUN interface address, not applicable for Linux
-    "gateway": "192.0.2.1", // TUN interface gateway, not applicable for Linux
-    "mask": "255.255.255.252", // TUN interface mask, not applicable for Linux
-    "dns": [ "8.8.8.8", "8.8.4.4" ], // TUN interface DNS, only applicable for Windows
-    "persist": false // Persist TUN interface after exit, only applicable for Linux
+    "mtu": 1500, // MTU size
   },
   "relay_tcps": [
     {
@@ -172,7 +179,7 @@ hysteria_traffic_uplink_bytes_total{auth="aGFja2VyISE="} 37452
   "recv_window_conn": 15728640, // QUIC stream receive window
   "recv_window": 67108864, // QUIC connection receive window
   "disable_mtu_discovery": false, // Disable Path MTU Discovery (RFC 8899)
-  "resolver": "1.1.1.1:53", // DNS resolver address
+  "resolver": "udp://1.1.1.1:53", // DNS resolver address
   "resolve_preference": "64" // DNS IPv4/IPv6 preference. Available options: "64" (IPv6 first, fallback to IPv4), "46" (IPv4 first, fallback to IPv6), "6" (IPv6 only), "4" (IPv4 only)
 }
 ```
