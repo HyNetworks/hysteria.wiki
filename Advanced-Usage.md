@@ -130,6 +130,9 @@ When no scheme is provided and the address is just an IP address, it wil be assu
     "name": "tun-hy", // TUN interface name
     "timeout": 300, // Timeout in seconds
     "mtu": 1500, // MTU size
+    "tcp_sndbuf": "4m", // TCP send buffer size, in a human-readable string representation (e.g. 4096, 4k, 2m)
+    "tcp_rcvbuf": "4m", // TCP receive buffer size, in a human-readable string representation (e.g. 4096, 4k, 2m)
+    "tcp_autotuning": true, // Enable TCP receive buffer auto-tuning
   },
   "relay_tcps": [
     {
