@@ -31,6 +31,7 @@
 - [自定义 CA 方法](自定义-CA-方法)
 - [Docker](关于-Docker)
 - [关于 HTTP/3](关于-HTTP3)
+- [Hysteria 支持 CDN 反代吗？](Hysteria-支持-CDN-反代吗？)
 
 ### Dev
 
