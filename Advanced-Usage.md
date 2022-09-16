@@ -159,11 +159,11 @@ When no scheme is provided and the address is just an IP address, it wil be assu
     }
   ],
   "tproxy_tcp": {
-    "listen": "127.0.0.1:9000", // TCP TProxy listen address
+    "listen": ":9000", // TCP TProxy listen address
     "timeout": 300 // TCP timeout in seconds
   },
   "tproxy_udp": {
-    "listen": "127.0.0.1:9000", // UDP TProxy listen address
+    "listen": ":9000", // UDP TProxy listen address
     "timeout": 60 // UDP session timeout in seconds
   },
   "redirect_tcp": {
