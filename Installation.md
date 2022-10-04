@@ -13,7 +13,7 @@
 
 ### Android
 
-- [SagerNet](https://github.com/SagerNet/SagerNet) with [hysteria-plugin](https://github.com/SagerNet/SagerNet/releases/tag/hysteria-plugin-1.1.0)
+- [SagerNet](https://github.com/SagerNet/SagerNet) with [hysteria-plugin](https://github.com/SagerNet/SagerNet/releases/tag/hysteria-plugin-1.2.1)
 - [Clash Meta for Android](https://github.com/MetaCubeX/ClashMetaForAndroid)
 
 ### iOS
