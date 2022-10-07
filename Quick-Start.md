@@ -12,9 +12,9 @@ Create a `config.json` under the root directory of the program:
     "domains": [
       "your.domain.com"
     ],
-    "email": "hacker@gmail.com"
+    "email": "your@email.com"
   },
-  "obfs": "fuck me till the daylight",
+  "obfs": "8ZuA2Zpqhuk8yakXvMjDqEXBwY",
   "up_mbps": 100,
   "down_mbps": 100
 }
@@ -29,7 +29,7 @@ clients need additional configuration. To use your own existing TLS certificate,
   "listen": ":36712",
   "cert": "/home/ubuntu/my.crt",
   "key": "/home/ubuntu/my.key",
-  "obfs": "fuck me till the daylight",
+  "obfs": "8ZuA2Zpqhuk8yakXvMjDqEXBwY",
   "up_mbps": 100,
   "down_mbps": 100
 }
@@ -62,7 +62,7 @@ Same as the server side, create a `config.json` under the root directory of the 
 ```json
 {
   "server": "example.com:36712",
-  "obfs": "fuck me till the daylight",
+  "obfs": "8ZuA2Zpqhuk8yakXvMjDqEXBwY",
   "up_mbps": 10,
   "down_mbps": 50,
   "socks5": {

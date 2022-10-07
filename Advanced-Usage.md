@@ -9,7 +9,7 @@
       "your.domain.com",
       "another.domain.net"
     ], // Domains for the ACME cert
-    "email": "hacker@gmail.com", // Registration email, optional but recommended
+    "email": "your@email.com", // Registration email, optional but recommended
     "disable_http": false, // Disable HTTP challenges
     "disable_tlsalpn": false, // Disable TLS-ALPN challenges
     "alt_http_port": 8080, // Alternate port for HTTP challenges

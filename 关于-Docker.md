@@ -48,9 +48,9 @@ cat <<EOF > hysteria.json
     "domains": [
       "your.domain.com"
     ],
-    "email": "hacker@gmail.com"
+    "email": "your@email.com"
   },
-  "obfs": "fuck me till the daylight",
+  "obfs": "8ZuA2Zpqhuk8yakXvMjDqEXBwY",
   "up_mbps": 100,
   "down_mbps": 100
 }
