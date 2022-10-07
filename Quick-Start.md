@@ -40,6 +40,9 @@ is Hysteria/QUIC, which could be useful for bypassing DPI blocking or QoS. If th
 not match, no connection can be established. Therefore, this can also serve as a simple password authentication. For
 more advanced authentication schemes, see `auth` in [Advanced Usage](Advanced-Usage).
 
+> **Warning**
+> For users who use Hysteria to bypass censorship in China, Iran, etc., we strongly advise you NOT to disable obfs. And remember to use a strong password of your own.
+
 `up_mbps` and `down_mbps` limit the maximum upload and download speed of the server for each client. Feel free to remove
 them if you don't need.
 
