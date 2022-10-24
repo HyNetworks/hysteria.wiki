@@ -14,9 +14,7 @@ Create a `config.json` under the root directory of the program:
     ],
     "email": "your@email.com"
   },
-  "obfs": "8ZuA2Zpqhuk8yakXvMjDqEXBwY",
-  "up_mbps": 100,
-  "down_mbps": 100
+  "obfs": "8ZuA2Zpqhuk8yakXvMjDqEXBwY"
 }
 ```
 
@@ -29,9 +27,7 @@ clients need additional configuration. To use your own existing TLS certificate,
   "listen": ":36712",
   "cert": "/home/ubuntu/my.crt",
   "key": "/home/ubuntu/my.key",
-  "obfs": "8ZuA2Zpqhuk8yakXvMjDqEXBwY",
-  "up_mbps": 100,
-  "down_mbps": 100
+  "obfs": "8ZuA2Zpqhuk8yakXvMjDqEXBwY"
 }
 ```
 
@@ -42,9 +38,6 @@ more advanced authentication schemes, see `auth` in [Advanced Usage](Advanced-Us
 
 > **⚠ Warning ⚠**
 > For users who use Hysteria to bypass censorship in China, Iran, etc., we strongly advise you NOT to disable obfs. And remember to use a strong password of your own.
-
-`up_mbps` and `down_mbps` limit the maximum upload and download speed of the server for each client. Feel free to remove
-them if you don't need.
 
 To launch the server, simply run
 
