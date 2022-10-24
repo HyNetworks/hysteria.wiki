@@ -111,6 +111,9 @@ When no scheme is provided and the address is just an IP address, it wil be assu
   "down_mbps": 50, // Max download Mbps
   "retry": 3, // Number of retries when unable to connect to the server at startup. 0 (default) = no retry. Negative value = infinite retries.
   "retry_interval": 5, // Retry interval in seconds
+  "quit_on_disconnect": false, // Quit the client when disconnected from the server
+  "handshake_timeout": 10, // Handshake timeout in seconds
+  "idle_timeout": 60, // Idle timeout in seconds. The client will send a ping to the server every 2/5 of this value.
   "socks5": {
     "listen": "127.0.0.1:1080", // SOCKS5 listen address
     "timeout": 300, // TCP timeout in seconds
