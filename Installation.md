@@ -1,10 +1,15 @@
-### Windows, Linux, macOS CLI
+### Linux server deployment
 
 - Download pre-built binaries from https://github.com/tobyxdd/hysteria/releases
 - Use Docker or Docker Compose: [Docker](Docker)
 - Use our Arch Linux AUR: https://aur.archlinux.org/packages/hysteria/
 - Use the server installation script: https://raw.githubusercontent.com/HyNetwork/hysteria/master/install_server.sh
 - Build from source with `go build ./cmd`
+
+### Windows, Linux, macOS CLI
+
+- Same as above
+- [v2rayN](https://github.com/2dust/v2rayN) (Windows GUI)
 - [Clash.Meta](https://github.com/MetaCubeX/Clash.Meta)
 
 ### OpenWrt LuCI app
@@ -13,7 +18,7 @@
 
 ### Android
 
-- [SagerNet](https://github.com/SagerNet/SagerNet) with [hysteria-plugin](https://github.com/SagerNet/SagerNet/releases/tag/hysteria-plugin-1.2.1)
+- [Matsuri](https://github.com/MatsuriDayo/Matsuri) with [hysteria-plugin](https://github.com/MatsuriDayo/plugins/releases?q=Hysteria)
 - [Clash Meta for Android](https://github.com/MetaCubeX/ClashMetaForAndroid)
 
 ### iOS
