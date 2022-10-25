@@ -6,7 +6,7 @@
 - Use the server installation script: https://raw.githubusercontent.com/HyNetwork/hysteria/master/install_server.sh
 - Build from source with `go build ./cmd`
 
-### Windows, Linux, macOS CLI
+### Windows, Linux, macOS clients
 
 - Same as above
 - [v2rayN](https://github.com/2dust/v2rayN) (Windows GUI)
