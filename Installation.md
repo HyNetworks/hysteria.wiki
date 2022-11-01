@@ -10,7 +10,8 @@
 
 - Same as above
 - [v2rayN](https://github.com/2dust/v2rayN) (Windows GUI)
-- [Clash.Meta](https://github.com/MetaCubeX/Clash.Meta)
+- [NekoRay](https://github.com/MatsuriDayo/nekoray) (Windows/Linux/macOS GUI)
+- [Clash.Meta](https://github.com/MetaCubeX/Clash.Meta) (Clash kernel fork)
 
 ### OpenWrt LuCI app
 
